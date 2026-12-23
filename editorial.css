@@ -54,3 +54,5 @@ body.editorial{background:radial-gradient(ellipse at 80% 0%,#102845 0,transparen
 @media(max-width:820px){.editorial .hero-grid,.editorial .feature-grid{grid-template-columns:1fr}.editorial-header .nav-wrap{align-items:center}.editorial-header .site-nav{order:3;width:100%;gap:8px 16px;border-top:1px solid #193348;padding-top:8px}.editorial .feature-grid{gap:20px}.editorial .hero-image{max-width:640px}.editorial .editor-hero{padding-top:30px}}
 @media(max-width:380px){.editorial-header .nav-wrap{gap:8px}.editorial-header .brand{font-size:.9rem}.editorial .language-picker summary{padding:8px 11px;gap:7px}.editorial .editor-wrap{width:92%}.editorial .actions .editor-button,.editorial .actions .audio-toggle{font-size:.82rem;padding:9px 12px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.editorial .focus-card{transition:none}}
+
+@media(max-width:820px){.editorial-header .brand small{display:none}.editorial-header .nav-wrap{min-height:0}.editorial-header .site-nav{gap:6px 14px;padding-top:7px}.editorial-header .site-nav a{font-size:.75rem}.editorial .hero-image{border-radius:15px}}
